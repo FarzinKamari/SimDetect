@@ -1,0 +1,11 @@
+streamlit
+numpy
+pandas
+Pillow
+imageio
+scikit-image
+torch
+torchvision
+sewar
+piq
+lpips
